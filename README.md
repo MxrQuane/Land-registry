@@ -1,6 +1,10 @@
 # Land registry (Team C1): Fabric + Hedera
 
-Names and roles (R1–R4): _fill in_
+Names and roles (R1–R4): 
+R1- Achouri Aissa
+R2- Sabegh Nour El Islam
+R3- Haine Merouane
+R4- Laifa Achraf
 
 Needs: Docker, Node.js 18+, fabric-samples (Fabric 3.1), a Hedera testnet ECDSA account.
 On Windows, run everything inside WSL2.
@@ -25,9 +29,4 @@ On Windows, run everything inside WSL2.
     cp .env.example .env          # add your private key
     npx hardhat run scripts/deploy.js --network testnet   # add CONTRACT_ADDRESS to .env
     npx hardhat run scripts/demo.js --network testnet
-    npx hardhat run scripts/concurrent.js --network testnet   # needs about 30 test HBAR
-
-## Simplifications to mention in the report
-- Org2 stands for both notaries and banks, so Fabric does not tell them apart.
-- On Hedera one account holds all three roles in the demo.
-- TRANSFERRED is final, following the lifecycle in the guide.
+    npx hardhat run scripts/concurrent.js --network testnet
